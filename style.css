@@ -1,0 +1,53 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+padding:20px;
+}
+
+#notesContainer{
+display:grid;
+grid-template-columns:repeat(auto-fill,250px);
+gap:15px;
+justify-content:center;
+margin-top:20px;
+}
+
+.note{
+padding:15px;
+border-radius:10px;
+text-align:left;
+min-height:150px;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.note textarea{
+width:100%;
+height:80px;
+border:none;
+background:transparent;
+resize:none;
+outline:none;
+}
+
+.note input{
+width:100%;
+border:none;
+font-weight:bold;
+background:transparent;
+outline:none;
+}
+
+.floatingBtn{
+position:fixed;
+bottom:30px;
+right:30px;
+width:60px;
+height:60px;
+border-radius:50%;
+font-size:30px;
+background:#4CAF50;
+color:white;
+border:none;
+cursor:pointer;
+}

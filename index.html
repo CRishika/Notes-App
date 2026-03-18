@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Notes App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>My Notes App</h2>
+
+<div id="noteArea" style="display:none;">
+
+<input type="text" id="noteTitle" placeholder="Note Title">
+
+<br><br>
+
+<textarea id="noteInput" placeholder="Write your note..."></textarea>
+
+<br><br>
+
+<select id="noteColor">
+<option value="#fff8a6">Yellow</option>
+<option value="#a6e3ff">Blue</option>
+<option value="#b4f8c8">Green</option>
+<option value="#ffd6e0">Pink</option>
+<option value="#ffffff">White</option>
+</select>
+
+<br><br>
+
+<button onclick="addNote()">Save Note</button>
+
+</div>
+
+<div id="notesContainer"></div>
+
+<button class="floatingBtn" onclick="showNoteBox()">+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
